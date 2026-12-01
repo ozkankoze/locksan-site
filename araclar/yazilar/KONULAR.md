@@ -94,3 +94,5 @@
 - pompa-bakiminda-loto
 - elektrik-panosu-bakiminda-loto
 - paketleme-ve-ambalaj-makinelerinde-loto
+- tekstil-sektorunde-loto
+- hastanelerde-loto-teknik-servis
